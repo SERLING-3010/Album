@@ -1,0 +1,45 @@
+body {
+    font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    background: #000000;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.box {
+    background: #c2af02;
+    width: 300px;
+    height: 500px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.box img {
+    width: 100%;
+    height: 495px;
+    object-fit: cover;
+    border: 6px solid gold;
+    border-radius: 8px;
+}
+
+.box h2 {
+    margin: 16px 0 8px;
+    font-size: 24px;
+    color: #000;
+}
+
+.box p {
+    font-size: 16px;
+    color: #555;
+    text-align: center;
+    margin: 0;
+}
